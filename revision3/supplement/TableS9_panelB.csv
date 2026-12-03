@@ -1,0 +1,5 @@
+Analysis,Failure rate,Failures,Gate AURC,"Difference, gate minus random",Gate AUROC,Entropy AUROC,Metrics with non-zero terms (refits)
+"Development, native resolution, locked out-of-fold gate",13.5%,"1,293",0.042 (0.034 to 0.051),−0.012 (−0.015 to −0.007),0.63 (0.58 to 0.69),0.91 (0.90 to 0.92),
+"Development, harmonized to external resolution, locked out-of-fold gate",13.1%,"1,260",0.042 (0.035 to 0.051),−0.012 (−0.014 to −0.008),0.63 (0.58 to 0.68),0.91 (0.90 to 0.92),
+"External, gate refitted on native-resolution development data",10.2%,109,0.048 (0.040 to 0.056),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.47),0.88 (0.84 to 0.91),"Sharpness (Tenengrad), Luminance entropy"
+"External, gate refitted on harmonized development data",10.2%,109,0.049 (0.040 to 0.058),0.003 (−0.001 to 0.008),0.42 (0.37 to 0.47),0.88 (0.84 to 0.91),"Sharpness (Tenengrad), Luminance entropy"

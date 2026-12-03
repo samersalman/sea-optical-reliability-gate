@@ -1,0 +1,12 @@
+Analysis,Frames,Patients,Failures,Gate AURC,Random AURC,"Difference, gate minus random",Gate AUROC,Metrics with non-zero terms (refits)
+"Locked gate OOF, training-center frames matched to external acquisition (small channel, PNG)","4,163",50,280,0.030 (0.026 to 0.035),0.036,−0.006 (−0.009 to −0.003),0.61 (0.56 to 0.65),
+"Gate refitted on matched training-center frames (small channel, PNG), scored at external center","1,069",38,109,0.042 (0.035 to 0.051),0.046,−0.004 (−0.008 to −0.000),0.51 (0.45 to 0.57),"RMS contrast, Sharpness (Tenengrad), Haze (dark channel), Illumination fall-off, Luminance entropy"
+"Gate refitted on matched lumbar small-channel PNG training frames, scored on external lumbar frames",907,33,95,0.047 (0.041 to 0.054),0.047,0.000 (−0.000 to 0.000),0.50 (0.50 to 0.50),none (constant score)
+"Locked gate, external center, Normal frames",426,38,26,0.038 (0.027 to 0.051),0.036,0.003 (−0.003 to 0.009),0.40 (0.32 to 0.50),
+"Locked gate OOF, training center, Normal frames","2,255",57,28,0.022 (0.018 to 0.027),0.022,−0.000 (−0.003 to 0.003),0.54 (0.39 to 0.64),
+"Locked gate, external center, Difficult frames",643,37,83,0.056 (0.048 to 0.064),0.053,0.003 (−0.001 to 0.007),0.40 (0.35 to 0.47),
+"Locked gate OOF, training center, Difficult frames","7,335",61,1265,0.051 (0.040 to 0.065),0.064,−0.013 (−0.016 to −0.006),0.60 (0.54 to 0.67),
+"Gate fitted on D1, scored on D2 (same center, other image size)","1,617",20,304,0.054 (0.045 to 0.064),0.067,−0.013 (−0.023 to −0.002),,
+"Gate fitted on D1, scored at the external center","1,069",38,109,0.048 (0.040 to 0.057),0.046,0.002 (−0.002 to 0.006),,
+"Gate fitted on D2, scored at the external center (constant score)","1,069",38,109,0.046 (0.040 to 0.053),0.046,−0.000 (−0.000 to 0.000),,
+"Gate fitted on D2, scored on D1 (constant score)","7,973",41,989,0.051 (0.043 to 0.060),0.051,−0.000 (−0.000 to 0.000),,

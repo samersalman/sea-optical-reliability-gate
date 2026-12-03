@@ -1,0 +1,13 @@
+Setting,Value
+Elastic-net mixing parameter,0.5000
+Penalty (one-standard-error rule),0.0994
+Natural-spline degrees of freedom per metric,3
+Inner patient-grouped folds,5
+"Seed, global",20261020
+"Seed, fold assignment",20261021
+"Seed, segmenter training",20261022
+"Seed, bootstrap",20261023
+"Seed, perturbation",20261024
+Failure threshold (IoU),0.9000
+"Flag cutoff, 90% coverage (log-odds)",−1.5643
+"Flag cutoff, 80% coverage (log-odds)",−1.7418

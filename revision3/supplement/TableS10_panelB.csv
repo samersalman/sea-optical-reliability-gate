@@ -1,0 +1,7 @@
+Status,Analyses,Location
+Locked primary analysis,External AURC of the locked optical gate against random ordering,Results 3.3; Table 3
+Secondary analyses set in the plan,"AUROC, selective risk and calibration; predicted area, pixel entropy, ensemble disagreement and gate-plus-ensemble comparators; SegFormer transfer; single-family perturbations; metric associations; stream alerts",Results 3.2 to 3.5; Tables 2 to 4
+Exploratory variants listed in the plan,"Boosted trees, additive model, domain covariate, background-only and device-normalized metrics, leave-one-domain-out fits",Results 3.3 and 3.4; Table S6
+"Post hoc, after external results, before first submission","Covariate-shift classifier, retained metrics, within-domain AUROC, spline range check diagnostics",Results 3.3; Table S3
+"Post hoc, first revision round","Threshold sensitivity, fixed cutoffs, calibration fifths, patient-balanced estimates, interactions, matched subgroups, ablation, perturbation gate behavior, boundary metrics, harmonization, localized and combined perturbations, latency","Tables S1, S2 and S4 to S9"
+"Post hoc, second revision round","Color-channel, illumination, spatial-detail and noise descriptors by domain",Table S11

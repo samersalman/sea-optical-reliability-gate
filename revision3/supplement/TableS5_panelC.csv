@@ -1,0 +1,10 @@
+Statistic,Training center,External center
+"AURC, gate",0.046 (0.041 to 0.051),0.048 (0.041 to 0.055)
+"AURC, pixel entropy",0.026 (0.024 to 0.029),0.025 (0.022 to 0.028)
+"AURC, ensemble disagreement",0.027 (0.024 to 0.030),0.025 (0.022 to 0.028)
+"AURC, random ordering",0.052 (0.048 to 0.057),0.047 (0.040 to 0.054)
+"AUROC, gate",0.62 (0.59 to 0.65),0.41 (0.34 to 0.47)
+"AUROC, pixel entropy",0.91 (0.90 to 0.93),0.90 (0.87 to 0.92)
+"AUROC, ensemble disagreement",0.91 (0.90 to 0.93),0.88 (0.83 to 0.92)
+"AURC difference, gate minus random",−0.007 (−0.009 to −0.005),0.001 (−0.002 to 0.004)
+"AURC difference, gate minus entropy",0.019 (0.016 to 0.022),0.022 (0.017 to 0.028)

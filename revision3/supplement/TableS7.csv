@@ -1,0 +1,30 @@
+Variant,Family,External AURC,Difference from random ordering,External AUROC,Metrics with non-zero terms
+Locked gate (reference),reference,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),"Local contrast, Sharpness (Tenengrad), Luminance entropy"
+Drop Mean luminance,leave-one-metric-out,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),"Local contrast, Sharpness (Tenengrad), Luminance entropy"
+Drop RMS contrast,leave-one-metric-out,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),"Local contrast, Sharpness (Tenengrad), Luminance entropy"
+Drop Local contrast,leave-one-metric-out,0.048 (0.040 to 0.056),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.47),"Sharpness (Tenengrad), Luminance entropy"
+Drop Sharpness (Tenengrad),leave-one-metric-out,0.050 (0.041 to 0.061),0.004 (−0.000 to 0.010),0.40 (0.35 to 0.46),"Local contrast, Luminance entropy"
+Drop Under-exposed fraction,leave-one-metric-out,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),"Local contrast, Sharpness (Tenengrad), Luminance entropy"
+Drop Saturated fraction,leave-one-metric-out,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),"Local contrast, Sharpness (Tenengrad), Luminance entropy"
+Drop Specular fraction,leave-one-metric-out,0.048 (0.040 to 0.056),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.47),"Sharpness (Tenengrad), Luminance entropy"
+Drop Haze (dark channel),leave-one-metric-out,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),"Local contrast, Sharpness (Tenengrad), Luminance entropy"
+Drop Red dominance,leave-one-metric-out,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),Sharpness (Tenengrad)
+Drop Illumination fall-off,leave-one-metric-out,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),Sharpness (Tenengrad)
+Drop Luminance entropy,leave-one-metric-out,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.48),"Local contrast, Sharpness (Tenengrad)"
+Single metric: Mean luminance,single-metric (unpenalised if the penalty removed it),0.045 (0.038 to 0.054),−0.001 (−0.004 to 0.003),0.51 (0.45 to 0.59),Mean luminance
+Single metric: RMS contrast,single-metric (unpenalised if the penalty removed it),0.038 (0.034 to 0.045),−0.008 (−0.012 to −0.004),0.56 (0.50 to 0.62),RMS contrast
+Single metric: Local contrast,single-metric (unpenalised if the penalty removed it),0.052 (0.042 to 0.066),0.006 (0.000 to 0.014),0.37 (0.31 to 0.43),Local contrast
+Single metric: Sharpness (Tenengrad),single-metric (unpenalised if the penalty removed it),0.048 (0.039 to 0.058),0.002 (−0.002 to 0.006),0.43 (0.38 to 0.48),Sharpness (Tenengrad)
+Single metric: Under-exposed fraction,single-metric (unpenalised if the penalty removed it),0.052 (0.039 to 0.068),0.006 (−0.002 to 0.017),0.47 (0.40 to 0.54),Under-exposed fraction
+Single metric: Saturated fraction,single-metric (unpenalised if the penalty removed it),0.043 (0.037 to 0.051),−0.003 (−0.008 to 0.002),0.51 (0.44 to 0.59),Saturated fraction
+Single metric: Specular fraction,single-metric (unpenalised if the penalty removed it),0.040 (0.035 to 0.044),−0.006 (−0.011 to −0.002),0.55 (0.48 to 0.61),Specular fraction
+Single metric: Haze (dark channel),single-metric (unpenalised if the penalty removed it),0.046 (0.038 to 0.059),−0.000 (−0.005 to 0.007),0.50 (0.44 to 0.57),Haze (dark channel)
+Single metric: Red dominance,single-metric (unpenalised if the penalty removed it),0.046 (0.038 to 0.055),0.000 (−0.004 to 0.004),0.54 (0.48 to 0.61),Red dominance
+Single metric: Illumination fall-off,single-metric (unpenalised if the penalty removed it),0.038 (0.034 to 0.043),−0.009 (−0.012 to −0.005),0.60 (0.54 to 0.64),Illumination fall-off
+Single metric: Luminance entropy,single-metric (unpenalised if the penalty removed it),0.047 (0.041 to 0.053),0.001 (−0.002 to 0.003),0.44 (0.40 to 0.49),Luminance entropy
+"Retained three metrics only, refitted",subset,0.046 (0.040 to 0.053),−0.000 (−0.000 to 0.000),0.50 (0.50 to 0.50),none (constant score)
+Linear terms (no splines),functional form,0.055 (0.042 to 0.072),0.009 (0.000 to 0.020),0.37 (0.32 to 0.44),"RMS contrast, Local contrast, Sharpness (Tenengrad), Luminance entropy"
+"Locked gate, external inputs clamped to development range (constant extrapolation)",functional form,0.048 (0.040 to 0.057),0.002 (−0.002 to 0.006),0.42 (0.37 to 0.47),"Local contrast, Sharpness (Tenengrad), Luminance entropy"
+"Robust scaling (winsorized at development 1st/99th percentile, median/IQR)",scaling,0.054 (0.041 to 0.071),0.008 (−0.000 to 0.020),0.38 (0.34 to 0.43),"Local contrast, Sharpness (Tenengrad), Under-exposed fraction, Haze (dark channel)"
+Rank transform to development distribution,scaling,0.044 (0.036 to 0.052),−0.003 (−0.007 to 0.002),0.49 (0.45 to 0.55),"Sharpness (Tenengrad), Haze (dark channel), Red dominance"
+"Within-domain rank normalization (external ranks from external optics, label-free)",domain normalization,0.049 (0.040 to 0.061),0.003 (−0.002 to 0.010),0.43 (0.36 to 0.49),"Sharpness (Tenengrad), Haze (dark channel)"

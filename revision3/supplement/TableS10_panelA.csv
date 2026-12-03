@@ -1,0 +1,13 @@
+Date and time,Event,Source of the date
+20 October,Analysis plan written; original version kept,Header of v1/config/analysis_plan.yaml; v1/config/history/analysis_plan_original.yaml
+"20 October, 05:00","Pilot decision record: failure threshold 0.90, 20 epochs, no non-inferiority margin",v1/config/G2_decision.md; file modification time on the authors’ computer
+"20 October, 12:18 and 13:04",Final U-Net and SegFormer checkpoints saved,File modification times; SHA-256 in v1/config/history/weights_sha256.txt
+"20 October, 13:49:17 to 13:49:35",Fold and final model objects created,Creation times stored inside the saved objects (revision3/model_spec/objects.csv)
+"20 October, 13:49:35","Gate, predicted-area, ensemble-stack and fold objects saved and sealed with the threshold, margin, epochs and entropy choice",locked_at and SHA-256 values in v1/config/analysis_lock.yaml; file modification times of the saved objects
+"20 October, after the lock",Locked external evaluation; evaluation script stops unless the lock hashes match,v1/R/04b_external_eval.R
+"20 October, from 14:42",First post hoc diagnostics,File creation times on the authors’ computer
+"20 October, 19:53 (21 October, 00:53 UTC)","First public commit of code, gate objects and lock",GitHub commit history
+22 October,Release v1.0.0,GitHub release; Zenodo
+10 November,"Release v.2.0.0 (regenerated Figure 1, checkpoints)",GitHub release; Zenodo
+25 to 26 November,"Post hoc analyses of the first revision round shown in Tables S1, S2 and S4 to S9; release v.2.1.0",GitHub release; Zenodo
+3 December,Post hoc acquisition descriptors (Table S11),revision3 folder; release v.2.2.0

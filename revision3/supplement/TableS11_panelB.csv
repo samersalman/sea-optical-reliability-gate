@@ -1,0 +1,11 @@
+Descriptor,"OR, training center (95% CI)","OR, external center (95% CI)","P, interaction"
+Red chromaticity,1.53 (1.35 to 1.72),1.34 (1.02 to 1.77),0.401
+Green chromaticity,0.63 (0.54 to 0.73),0.56 (0.41 to 0.77),0.524
+Blue chromaticity,0.75 (0.64 to 0.86),0.98 (0.77 to 1.25),0.055
+Log red-to-green ratio,1.55 (1.36 to 1.76),1.58 (1.17 to 2.15),0.894
+Log blue-to-green ratio,1.23 (0.96 to 1.57),1.63 (1.15 to 2.32),0.197
+Central-zone luminance,1.53 (1.36 to 1.73),1.31 (1.09 to 1.57),0.161
+Rim-zone luminance,0.99 (0.89 to 1.10),0.69 (0.53 to 0.89),0.012
+Rim-to-center luminance ratio,0.50 (0.42 to 0.60),0.42 (0.26 to 0.68),0.508
+Fine-detail share (log),0.68 (0.54 to 0.85),1.08 (0.84 to 1.38),0.007
+Noise estimate (log),0.54 (0.42 to 0.68),3.33 (1.42 to 7.81),<0.001

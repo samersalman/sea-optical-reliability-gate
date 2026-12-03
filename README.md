@@ -2,7 +2,9 @@
 
 Analysis code, locked analysis settings, derived per-frame tables and aggregate results for a retrospective external-validation study. The question: can physically interpretable optical metrics of an endoscopic spine surgery frame (11 measures such as luminance, contrast, sharpness, saturation, glare, haze and red dominance, computed inside the detected circular field of view) flag the frames where an instrument-segmentation model fails? Two segmenters (U-Net with a ResNet34 encoder, and SegFormer-B0) are trained on the Center 1 patients of the public Spine Endoscopic Atlas (SEA) with patient-grouped five-fold cross-fitting. A penalized logistic "optical gate" is fitted on the out-of-fold results, locked, and then tested once on Center 2 (38 patients, 1,069 frames). A frame counts as a failure when its IoU is below 0.90. Secondary analyses perturb frames with seven physical degradations (defocus, haze, under- and over-exposure, blood absorption, glare, noise) and apply the locked gate to 20 unlabeled surgical videos.
 
-Target paper: "Optical Quality Metrics for Detecting Instrument Segmentation Failure in Endoscopic Spine Surgery". Manuscript in preparation.
+Target paper: "External Validation of an Optical-Metric Reliability Gate for Detecting Instrument Segmentation Failure in Endoscopic Spine Surgery". Under peer review.
+
+Quick links: model specification (`revision3/MODEL_SPEC.md`), Supplementary Tables S1 to S11 as data (`revision3/supplement/INDEX.md`), lock record and its limits (`revision3/LOCK_RECORD.md`).
 
 ## Main result
 
@@ -38,6 +40,8 @@ v1/
   work/      models/gate_*.rds (the four locked gate objects), qc/exhibits/fig1b_tiles.py
 revision2/  post hoc analyses added during peer review (revision2/README.md); exploratory, the locked
             gate is unchanged
+revision3/  acquisition descriptors, model specification, lock record and supplementary tables as data
+            (revision3/README.md); the locked gate is unchanged
 ```
 
 `config/history/` holds the original plan, a copy of the lock taken at lock time, `pip_freeze.txt`, `r_sessioninfo.txt` and `weights_sha256.txt`. `config/CONTRACTS.md` defines every derived table. `config/G2_decision.md` and `CONTRACTS.md` are historical records and name some files under `v1/work/` that are not shipped.

@@ -1,0 +1,16 @@
+{
+ "n_frames": 10659,
+ "max_abs_difference_from_stored_metrics": {
+  "lum_mean": 0.0,
+  "contrast_rms": 0.0,
+  "contrast_local": 0.0,
+  "sharp_tenengrad": 0.0,
+  "under_frac": 0.0,
+  "sat_frac": 0.0,
+  "spec_frac": 0.0,
+  "haze_dcp": 0.0,
+  "red_dom": 0.0,
+  "illum_slope": 0.0,
+  "lum_entropy": 0.0
+ }
+}

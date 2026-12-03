@@ -1,0 +1,7 @@
+Domain,Outcome,Frames,Median predicted risk,Interquartile range
+D1,No failure,"6,984",12.8%,11.5% to 13.5%
+D1,Failure,989,13.2%,12.6% to 16.4%
+D2,No failure,"1,313",12.8%,12.0% to 15.2%
+D2,Failure,304,12.8%,12.6% to 14.3%
+D3,No failure,960,14.3%,12.9% to 15.8%
+D3,Failure,109,13.5%,12.6% to 15.0%

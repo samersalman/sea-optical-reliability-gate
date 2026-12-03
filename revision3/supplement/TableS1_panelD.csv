@@ -1,0 +1,9 @@
+Family,Failure rate,Gate AUROC,Entropy AUROC
+Defocus,13.5% (10.7 to 16.6),0.74 (0.69 to 0.78),0.89 (0.86 to 0.92)
+Haze,16.9% (14.3 to 19.6),0.70 (0.66 to 0.73),0.89 (0.87 to 0.91)
+Under-exposure,2.4% (1.4 to 3.5),0.75 (0.67 to 0.86),0.87 (0.80 to 0.94)
+Over-exposure,5.6% (4.1 to 7.2),0.59 (0.50 to 0.69),0.91 (0.88 to 0.94)
+Blood absorption,4.9% (3.6 to 6.3),0.65 (0.57 to 0.73),0.88 (0.84 to 0.91)
+Specular glare,5.4% (4.0 to 7.0),0.50 (0.44 to 0.56),0.89 (0.85 to 0.92)
+Sensor noise,19.1% (16.2 to 22.0),0.75 (0.73 to 0.78),0.91 (0.89 to 0.93)
+All conditions,9.7% (8.3 to 11.1),0.69 (0.66 to 0.71),0.90 (0.89 to 0.92)
