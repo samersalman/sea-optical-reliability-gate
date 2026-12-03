@@ -1,0 +1,11 @@
+Partition,Fifth of predicted risk (1 = lowest),Frames,Mean predicted failure risk,Observed failure rate,Mean 1 minus IoU
+Training center,1,"1,918",10.0%,6.6%,0.037
+Training center,2,"1,918",11.9%,9.2%,0.043
+Training center,3,"2,374",12.8%,15.3%,0.057
+Training center,4,"1,462",13.7%,13.9%,0.055
+Training center,5,"1,918",18.0%,22.2%,0.076
+External center,1,214,12.2%,13.1%,0.049
+External center,2,214,13.2%,14.0%,0.049
+External center,3,213,14.3%,8.9%,0.045
+External center,4,214,15.4%,7.9%,0.044
+External center,5,214,17.0%,7.0%,0.042

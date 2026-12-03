@@ -1,0 +1,6 @@
+Term,Coefficient (log-odds)
+Intercept,−1.7089
+"Local contrast, spline basis 1",−0.0195
+"Sharpness (Tenengrad), spline basis 2",−0.5994
+"Sharpness (Tenengrad), spline basis 3",0.1450
+"Luminance entropy, spline basis 2",0.6532

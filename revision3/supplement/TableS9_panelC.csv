@@ -1,0 +1,8 @@
+Step,Device,"Median, ms","10th to 90th percentile, ms"
+Gate scoring from the 11 metrics,CPU,0.004,
+Field-of-view detection,"CPU, one thread",3.9,3.6 to 4.4
+Canvas and 11 optical metrics,"CPU, one thread",15.6,14.4 to 16.6
+U-Net forward pass plus pixel entropy,CPU,57.1,49.6 to 70.3
+U-Net and SegFormer forward passes plus disagreement,CPU,480.5,271.1 to 652.0
+U-Net forward pass plus pixel entropy,GPU (Metal),12.4,11.9 to 13.2
+U-Net and SegFormer forward passes plus disagreement,GPU (Metal),18.8,18.3 to 19.4

@@ -1,0 +1,28 @@
+Type,Condition,Severity,Failure rate,Median change in IoU,Median change in gate risk,Gate AUROC,Entropy AUROC
+Baseline,None (baseline),0,0.8%,0.000,0.000,0.47,0.93
+Localized,Blood absorption,3,4.5%,−0.000,0.001,0.67,0.86
+Localized,Blood absorption,5,10.5%,−0.001,0.001,0.74,0.86
+Localized,Defocus,3,4.2%,−0.002,0.003,0.63,0.77
+Localized,Defocus,5,6.5%,−0.005,0.004,0.67,0.72
+Localized,Over-exposure,3,5.8%,−0.000,−0.003,0.72,0.84
+Localized,Over-exposure,5,11.8%,−0.002,−0.003,0.66,0.90
+Localized,Under-exposure,3,10.0%,−0.001,0.001,0.85,0.93
+Localized,Under-exposure,5,16.0%,−0.002,0.001,0.78,0.91
+Localized,Haze,3,9.2%,−0.001,0.002,0.70,0.91
+Localized,Haze,5,12.5%,−0.005,0.001,0.70,0.88
+Localized,Sensor noise,3,8.2%,−0.001,−0.001,0.58,0.87
+Localized,Sensor noise,5,21.2%,−0.007,0.006,0.52,0.87
+Combined,Blood absorption + Under-exposure,3,5.2%,−0.001,0.039,0.61,0.85
+Combined,Blood absorption + Under-exposure,5,18.8%,−0.008,0.051,0.48,0.88
+Combined,Defocus + Haze,3,41.0%,−0.040,0.066,0.56,0.86
+Combined,Defocus + Haze,5,82.2%,−0.255,0.059,0.39,0.92
+Combined,Defocus + Sensor noise,3,31.2%,−0.023,−0.001,0.62,0.82
+Combined,Defocus + Sensor noise,5,81.0%,−0.286,0.030,0.58,0.84
+Combined,Over-exposure + Specular glare,3,7.0%,−0.004,−0.002,0.50,0.90
+Combined,Over-exposure + Specular glare,5,20.8%,−0.020,0.006,0.48,0.86
+Combined,Specular glare + Sensor noise,3,21.0%,−0.012,0.007,0.39,0.83
+Combined,Specular glare + Sensor noise,5,64.0%,−0.139,0.033,0.39,0.86
+Combined,Haze + Under-exposure,3,17.0%,−0.007,0.046,0.55,0.87
+Combined,Haze + Under-exposure,5,35.5%,−0.036,0.030,0.39,0.84
+All localized,,3 and 5,10.0% (8.1 to 12.2),,,0.69 (0.64 to 0.74),0.88 (0.85 to 0.90)
+All combined,,3 and 5,35.4% (32.2 to 38.7),,,0.59 (0.58 to 0.61),0.91 (0.90 to 0.92)

@@ -1,0 +1,15 @@
+Partition,Method,"AURC, risk 1 minus boundary IoU","AUROC, boundary IoU failure","AURC, risk HD95","AUROC, HD95 failure"
+Training center (out of fold),Optical gate,0.222 (0.202 to 0.248),0.65 (0.60 to 0.69),0.029 (0.024 to 0.035),0.58 (0.54 to 0.61)
+,Pixel entropy,0.160 (0.149 to 0.174),0.93 (0.92 to 0.94),0.016 (0.014 to 0.018),0.85 (0.83 to 0.86)
+,Ensemble disagreement,0.167 (0.156 to 0.181),0.90 (0.89 to 0.92),0.016 (0.014 to 0.019),0.84 (0.82 to 0.85)
+,Random ordering,0.256 (0.234 to 0.278),,0.034 (0.030 to 0.038),
+,Gate minus random,−0.033 (−0.040 to −0.022),,−0.006 (−0.007 to −0.002),
+,Boundary failures; HD95 failures; HD95 failures with IoU at least 0.90,"1,293",,"1,801; 722",
+,Spearman correlation of IoU with boundary IoU,0.94 (0.93 to 0.95),,,
+External center (locked gate),Optical gate,0.252 (0.230 to 0.273),0.47 (0.43 to 0.52),0.043 (0.035 to 0.050),0.43 (0.40 to 0.47)
+,Pixel entropy,0.173 (0.161 to 0.186),0.86 (0.82 to 0.89),0.017 (0.015 to 0.020),0.86 (0.83 to 0.89)
+,Ensemble disagreement,0.178 (0.167 to 0.191),0.85 (0.80 to 0.89),0.017 (0.015 to 0.020),0.87 (0.83 to 0.90)
+,Random ordering,0.249 (0.234 to 0.265),,0.042 (0.036 to 0.050),
+,Gate minus random,0.002 (−0.008 to 0.012),,0.000 (−0.004 to 0.005),
+,Boundary failures; HD95 failures; HD95 failures with IoU at least 0.90,123,,215; 112,
+,Spearman correlation of IoU with boundary IoU,0.95 (0.94 to 0.96),,,

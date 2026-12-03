@@ -1,0 +1,12 @@
+Metric,Retained by locked gate,"OR per training SD, training center","OR per training SD, external center",Ratio of ORs,P for interaction
+Mean luminance,No,1.24 (1.07 to 1.43),1.02 (0.80 to 1.29),0.82,0.164
+RMS contrast,No,0.59 (0.50 to 0.70),0.75 (0.58 to 0.97),1.27,0.120
+Local contrast,Yes,0.53 (0.43 to 0.64),1.83 (1.40 to 2.39),3.47,<0.001
+Sharpness (Tenengrad),Yes,0.51 (0.42 to 0.63),1.57 (1.16 to 2.12),3.07,<0.001
+Under-exposed fraction,No,0.68 (0.57 to 0.80),0.55 (0.01 to 49.44),0.82,0.931
+Saturated fraction,No,0.97 (0.83 to 1.15),1.12 (0.96 to 1.32),1.15,0.228
+Specular fraction,No,0.94 (0.82 to 1.08),0.87 (0.73 to 1.03),0.93,0.506
+Haze (dark channel),No,1.40 (1.19 to 1.66),0.95 (0.77 to 1.16),0.67,0.003
+Red dominance,No,1.36 (1.22 to 1.52),1.41 (1.03 to 1.91),1.03,0.853
+Illumination fall-off,No,0.71 (0.64 to 0.79),0.68 (0.57 to 0.80),0.95,0.596
+Luminance entropy,Yes,0.63 (0.55 to 0.73),1.43 (1.10 to 1.86),2.26,<0.001

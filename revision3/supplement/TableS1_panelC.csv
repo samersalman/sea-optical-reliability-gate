@@ -1,0 +1,43 @@
+Family,Severity,Median gate risk,Gate AUROC,Entropy AUROC
+Blood absorption,0,12.9%,0.47,0.93
+Blood absorption,1,13.1%,0.36,0.93
+Blood absorption,2,13.2%,0.61,0.81
+Blood absorption,3,13.7%,0.57,0.85
+Blood absorption,4,14.6%,0.54,0.87
+Blood absorption,5,15.9%,0.53,0.86
+Defocus,0,12.9%,0.47,0.93
+Defocus,1,14.1%,0.63,0.92
+Defocus,2,15.8%,0.63,0.82
+Defocus,3,17.1%,0.59,0.81
+Defocus,4,17.7%,0.54,0.83
+Defocus,5,18.1%,0.59,0.82
+Over-exposure,0,12.9%,0.47,0.93
+Over-exposure,1,12.7%,0.48,0.93
+Over-exposure,2,12.5%,0.59,0.92
+Over-exposure,3,12.6%,0.57,0.93
+Over-exposure,4,12.8%,0.63,0.91
+Over-exposure,5,13.4%,0.52,0.87
+Under-exposure,0,12.9%,0.47,0.93
+Under-exposure,1,13.4%,0.72,0.89
+Under-exposure,2,14.5%,0.73,0.84
+Under-exposure,3,15.8%,0.71,0.85
+Under-exposure,4,16.9%,0.73,0.88
+Under-exposure,5,18.0%,0.69,0.86
+Specular glare,0,12.9%,0.47,0.93
+Specular glare,1,12.5%,0.55,0.87
+Specular glare,2,12.5%,0.55,0.93
+Specular glare,3,12.4%,0.55,0.92
+Specular glare,4,12.3%,0.56,0.85
+Specular glare,5,12.3%,0.55,0.84
+Haze,0,12.9%,0.47,0.93
+Haze,1,14.0%,0.52,0.85
+Haze,2,15.5%,0.56,0.87
+Haze,3,17.0%,0.61,0.87
+Haze,4,17.8%,0.60,0.87
+Haze,5,17.7%,0.53,0.83
+Sensor noise,0,12.9%,0.47,0.93
+Sensor noise,1,12.6%,0.34,0.89
+Sensor noise,2,12.5%,0.45,0.88
+Sensor noise,3,13.2%,0.49,0.85
+Sensor noise,4,14.5%,0.49,0.84
+Sensor noise,5,16.0%,0.49,0.88
